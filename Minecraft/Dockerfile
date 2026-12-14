@@ -7,8 +7,8 @@ ENV MC_UID=1000 \
     MC_GROUP=minecraft \
     EULA=true \
     SERVER_PORT=25565 \
-    MC_VERSION=26.3 \
-    FORGE_VERSION=66.0.2
+    MC_VERSION=26.4 \
+    FORGE_VERSION=67.0.4
 
 USER root
 
